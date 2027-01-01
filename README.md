@@ -25,9 +25,19 @@ You can use either one alone, or both together.
 
 ## Install on Windows
 
-1. Download the `.exe` and open it.
-2. Windows may say **"Windows protected your PC"**. That appears because the app isn't signed by a registered publisher. If you're happy to continue, click **More info**, then **Run anyway**.
+1. Download the `.exe`. If your browser holds it back, see [below](#if-the-download-gets-stuck-in-chrome).
+2. Open it. Windows may say **"Windows protected your PC"**. That appears because the app isn't signed by a registered publisher. If you're happy to continue, click **More info**, then **Run anyway**.
 3. If you want to sync with a phone, let Mixtape through the firewall on **Private networks** when Windows asks.
+
+### If the download gets stuck in Chrome
+
+If the file is named something like `Unconfirmed 123456.crdownload`, Chrome is either still downloading it or waiting for you to confirm it. Chrome does this with apps that few people have downloaded and that aren't signed by a registered publisher.
+
+1. Press **Ctrl+J** to open Chrome's Downloads page.
+2. Find the Mixtape file. If it has a warning, such as "isn't commonly downloaded" or "Suspicious download", choose **Keep** or **Download suspicious file**. This may be behind an arrow or the **⋮** menu, and the wording varies by version.
+3. Once the file has its proper name, open it.
+
+Don't rename the `.crdownload` file yourself. Only keep the file if you downloaded it from this page. Edge may show a similar warning, with **Keep** in its **⋯** menu.
 
 ## Install on Android
 
